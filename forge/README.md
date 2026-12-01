@@ -1,0 +1,2 @@
+# Forge PBR Studio
+Static Three.js editor and experimental MCP resource. Deploy this directory on Vercel with framework Other. MCP endpoint: /mcp. Imports and generated textures stay in-browser. The iframe requires a reachable production URL and compatible ChatGPT app setup. Procedural PBR is not photorealistic AI generation. GLB export is not FBX export. AO is neutral; normal DirectX map flips green. Use existing UVs. No backend model editing or rig animation.
